@@ -1,6 +1,7 @@
 #include "device_registry.hpp"
 
 // Corsair devices
+#include "devices/corsair_virtuoso.hpp"
 #include "devices/corsair_void_rich.hpp"
 #include "devices/corsair_void_v2w.hpp"
 
@@ -92,6 +93,7 @@ void DeviceRegistry::initialize()
         registerDevice(std::make_unique<LogitechZoneWired>());
 
         // Corsair devices
+        registerDevice(std::make_unique<CorsairVirtuoso>());
         registerDevice(std::make_unique<CorsairVoidRich>());
         registerDevice(std::make_unique<CorsairVoidV2W>());
 
